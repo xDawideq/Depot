@@ -1,0 +1,147 @@
+.order-details {
+  padding: 100px 300px;
+}
+
+.order-details h3 {
+  font-size: 30px;
+  margin: 30px 0;
+}
+
+.billing-info {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.billing-info div {
+  width: 600px;
+}
+
+.billing-info label {
+  font-size: 14px;
+}
+
+.billing-info input {
+  height: 50px;
+  padding: 20px;
+  outline: none;
+  border: 1px solid #e1e1e1;
+}
+
+.billing-info input:focus {
+  background-color: #fafafa;
+}
+
+.billing-name {
+  display: flex;
+  gap: 20px;
+}
+
+.first-name,
+.last-name,
+.company-name,
+.country,
+.address,
+.town,
+.state,
+.post-code,
+.phone,
+.email {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.your-order-details .order-title,
+.your-order-details .orders div,
+.order-total {
+  border-bottom: 1px solid #e1e1e1;
+  padding: 20px 0;
+  display: flex;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.your-order-details div span,
+.order-total span {
+  font-size: 16px;
+}
+
+.your-order-details > div span,
+.order-total span {
+  color: grey;
+  font-weight: bold;
+  display: block;
+}
+
+.your-order-details > div p,
+.order-total p {
+  color: var(--text-color);
+}
+
+.your-order-details > div span:first-child,
+.order-total :first-child,
+.order-product :first-child {
+  width: 70%;
+}
+
+.your-order > p {
+  font-size: 13px;
+  color: var(--text-color);
+  margin: 40px 0;
+}
+
+.your-order > p span {
+  color: var(--main-color);
+}
+
+.your-order button {
+  border: none;
+  margin: 0;
+}
+
+.shipping {
+  display: flex;
+  align-items: center;
+  padding: 20px 0;
+  border-bottom: 1px solid #e1e1e1;
+}
+
+.ship-option {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ship-radio label {
+  color: var(--text-color);
+}
+
+.order-product :first-child {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.order-placed {
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  position: fixed;
+  background-color: rgba(0, 0, 0, 0.163);
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.congrats-msg {
+  width: 520px;
+  height: 300px;
+  background-color: rgb(237, 237, 237);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Depot</title>
+    <link rel="stylesheet" href="styles/nav.css" />
+    <link rel="stylesheet" href="styles/checkout.css" />
+    <link rel="stylesheet" href="styles/order-details.css" />
+    <link rel="stylesheet" href="styles/scroll-to-top.css" />
+    <link rel="stylesheet" href="styles/checkout-footer.css" />
+    <link rel="stylesheet" href="styles/responsive/nav-responsive.css" />
+    <link rel="stylesheet" href="styles/responsive/checkout.responsive.css" />
+    <link rel="stylesheet" href="styles/responsive/footer-responsive.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="checkout-background">
+      <div class="checkout-black"></div>
+      <h1>CHECKOUT</h1>
+    </div>
+
+    <div class="display-checkout">
+      <div class="empty-cart">
+        <div class="empty-msg">
+          <h2>YOUR CART IS CURRENTLY EMPTY.</h2>
+        </div>
+        <p>
+          Why not return to our amazing shop and start filling it with products.
+          Just click on the button below to instantly get back to the shop page.
+          Oh, and while you’re there, check out all of our mind-blowing
+          discounts.
+        </p>
+        <a href="index.html">RETURN TO SHOP</a>
+      </div>
+
+      <div class="order-details">
+        <div class="billing">
+          <h3>BILLING DETAILS</h3>
+          <div class="billing-info">
+            <div class="billing-name">
+              <div class="first-name">
+                <label for="first">First name ..* </label>
+                <input type="text" id="first" />
+              </div>
+
+              <div class="last-name">
+                <label for="second">Second name ..* </label>
+                <input type="text" id="second" />
+              </div>
+            </div>
+
+            <div class="company-name">
+              <label for="company">Company name (optional)</label>
+              <input type="text" id="company" />
+            </div>
+
+            <div class="country">
+              <label for="country">Country / Region ..*</label>
+              <input type="text" id="country" placeholder="Egypt" />
+            </div>
+
+            <div class="address">
+              <label for="street">Street address ..*</label>
+              <input
+                type="text"
+                id="street"
+                placeholder="House number and street name"
+              />
+              <input
+                type="text"
+                placeholder="Apartment, suite, unit, etc (optional)"
+              />
+            </div>
+
+            <div class="town">
+              <label for="town">Town / City ..*</label>
+              <input type="text" id="town" />
+            </div>
+
+            <div class="state">
+              <label for="state">State / County ..*</label>
+              <input type="text" id="state" />
+            </div>
+
+            <div class="post-code">
+              <label for="postcode">Postcode / ZIP ..*</label>
+              <input type="text" id="postcode" />
+            </div>
+
+            <div class="phone">
+              <label for="number">Phone ..*</label>
+              <input type="text" id="number" />
+            </div>
+
+            <div class="email">
+              <label for="email">Email address ..*</label>
+              <input type="text" id="email" />
+            </div>
+          </div>
+        </div>
+        <div class="your-order">
+          <h3>YOUR ORDER</h3>
+          <div class="your-order-details">
+            <div class="order-title">
+              <span>Product</span>
+              <span>Subtotal</span>
+            </div>
+
+            <div class="orders"></div>
+
+            <div class="shipping">
+              <span>Shipping</span>
+              <div class="ship-option">
+                <div class="ship-radio">
+                  <input type="radio" id="free" name="radio-ship" checked />
+                  <label for="free">Free shipping</label>
+                </div>
+                <div class="ship-radio">
+                  <input type="radio" id="local" name="radio-ship" />
+                  <label for="local">Local pickup</label>
+                </div>
+                <div class="ship-radio">
+                  <input type="radio" id="flat" name="radio-ship" />
+                  <label for="flat">Flat Rate: $10</label>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="order-total">
+            <span>Total</span>
+            <p>$0</p>
+          </div>
+
+          <p>
+            Your personal data will be used to process your order, support your
+            experience throughout this website, and for other purposes described
+            in our <span>privacy policy</span>.
+          </p>
+
+          <button id="place-order" href="index.html">PLACE ORDER</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="scripts/footer.js"></script>
+    <script src="scripts/functions.js"></script>
+    <script src="scripts/scroll-to-top.js"></script>
+    <script src="scripts/shared.js" type="module"></script>
+    <script src="scripts/navbar.js" type="module"></script>
+    <script src="scripts/checkout.js" type="module"></script>
+  </body>
+</html>
